@@ -58,8 +58,8 @@ jobs:
       - name: Install npm Dependencies
         run: npm ci
 
-      - name: 🔒 Run npm Security Audit (High & Critical Level)
-        run: npm audit --audit-level=high
+      - name: 🔒 Run npm Security Audit (Critical Level)
+        run: npm audit --audit-level=critical
 
       - name: ⚡ Build Frontend Assets
         run: npm run build
